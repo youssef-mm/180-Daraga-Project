@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>180 Daraga | Contact Us</title>
+    <link rel="stylesheet" href="h.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="contact.html" class="logo">
+            <img src="180daraga.png" alt="180 Daraga Logo">
+        </a>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="nav-links">
+            <a href="committees.html">Committees</a>
+            <a href="contact.html" class="active">Contact Us</a>
+        </div>
+    </nav>
+
+    <header class="header">
+        <h1>Contact <span>Us</span></h1>
+        <p>Ready to join? Fill the form below.</p>
+    </header>
+
+    <section class="form-container">
+        <form id="contactForm">
+            <div class="input-box">
+                <label>Full Name</label>
+                <input type="text" required>
+            </div>
+            
+            <div class="input-box">
+                <label>Email</label>
+                <input type="email" required>
+            </div>
+
+            <div class="input-box">
+                <label>Committee</label>
+                <select required>
+                    <option value="" disabled selected>Select Committee</option>
+                    <option value="technical">Technical</option>
+                    <option value="graphic">Graphic Design</option>
+                    <option value="video">Video Editing</option>
+                    <option value="smm">SMM</option>
+                    <option value="pr">PR</option>
+                </select>
+            </div>
+
+            <div class="input-box">
+                <label>Message</label>
+                <textarea rows="4"></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Send Message</button>
+        </form>
+    </section>
+
+    <script src="h.js"></script>
+</body>
+</html>

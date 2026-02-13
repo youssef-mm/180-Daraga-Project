@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>180 Daraga | Committees</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="h.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="committees.html" class="logo">
+            <img src="180daraga.png" alt="180 Daraga Logo">
+        </a>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="nav-links">
+            <a href="committees.html" class="active">Committees</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+    </nav>
+
+    <header class="header">
+        <h1>Our <span>Committees</span></h1>
+        <p>Choose your track and start the journey.</p>
+    </header>
+
+    <section class="grid-container">
+        <div class="card">
+            <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+            <h3>Technical</h3>
+            <p>Web Development & Problem Solving.</p>
+            <button class="btn-card" onclick="openModal('technical')">View Team & Details</button>
+        </div>
+
+        <div class="card">
+            <div class="card-icon"><i class="fas fa-paint-brush"></i></div>
+            <h3>Graphic Design</h3>
+            <p>Branding & Visual Identity.</p>
+            <button class="btn-card" onclick="openModal('graphic')">View Team & Details</button>
+        </div>
+
+        <div class="card">
+            <div class="card-icon"><i class="fas fa-video"></i></div>
+            <h3>Video Editing</h3>
+            <p>Montage & Storytelling.</p>
+            <button class="btn-card" onclick="openModal('video')">View Team & Details</button>
+        </div>
+
+        <div class="card">
+            <div class="card-icon"><i class="fas fa-hashtag"></i></div>
+            <h3>SMM</h3>
+            <p>Social Media Strategy.</p>
+            <button class="btn-card" onclick="openModal('smm')">View Team & Details</button>
+        </div>
+
+        <div class="card">
+            <div class="card-icon"><i class="fas fa-bullhorn"></i></div>
+            <h3>PR</h3>
+            <p>Public Relations & Deals.</p>
+            <button class="btn-card" onclick="openModal('pr')">View Team & Details</button>
+        </div>
+    </section>
+
+    <section class="whole-team-section">
+        <div class="header" style="padding-bottom: 20px;"> 
+            <h1>One <span>Family</span></h1>
+            <p>Behind every success, there is a great team.</p>
+        </div>
+
+        <div class="team-image-wrapper">
+            <img src="team.jpg" alt="180 Daraga Whole Team">
+            <div class="overlay-glow"></div>
+        </div>
+    </section>
+
+    <div id="teamModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <div class="modal-body">
+                <div class="modal-img">
+                    <img id="modalImage" src="" alt="Team Photo">
+                </div>
+                <div class="modal-text">
+                    <h2 id="modalTitle">Committee Name</h2>
+                    <p id="modalDesc">Committee details will appear here.</p>
+                    <a href="contact.html" class="btn-submit">Join This Committee</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="h.js"></script>
+</body>
+</html>
